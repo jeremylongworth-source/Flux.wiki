@@ -21,6 +21,13 @@ Press **Alt** to see underlined access keys. Shortcuts for controls inside a tab
 
 In the mapping grid, press F2 to edit the selected cell. In Review job, the status gives accepted and quarantined counts. Focus **Job results** for the details. Use **Previous page** or **Next page** when more records are available.
 
+## Smaller windows
+
+Resize the desktop window to fit your workspace. If the work area scrolls,
+use its scrollbar or press **Tab** to move to a control and bring it into
+view. **Help (F1)** and the latest status message stay visible while the
+work area scrolls.
+
 ## Windows contrast themes
 
 On Windows 11, go to **Settings > Accessibility > Contrast themes** to
