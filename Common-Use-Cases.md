@@ -12,6 +12,6 @@ An operations coordinator needs to tell the source team which rows to fix. After
 
 ## Move a clean inventory row into a reorder calculation
 
-An inventory planner needs a Quantix request with a trace back to the source row. In **Export to Quantix**, use the accepted row's `source.record` and a new handoff folder. Keep the request and lineage files together. For the sample, review the quarantined row and select **Allow export from a job with quarantined rows** before exporting record **1**. Import the request in Quantix to reproduce a **17-item** reorder point. [Export a Quantix request](Quantix-Handoff)
+An inventory planner needs a Quantix request with a trace back to the source row. In **Export to Quantix**, use the accepted row's `source.record` and a new handoff folder. Keep the request and lineage files together. For the sample, review the quarantined row and select **Allow export from a job with quarantined rows** before exporting record **1**. Copy the exported request path in Flux, then choose **Import copied request** in Quantix to reproduce a **17-item** reorder point. [Export a Quantix request](Quantix-Handoff)
 
 [Back to the wiki home](Home)

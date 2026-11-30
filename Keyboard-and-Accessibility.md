@@ -16,6 +16,7 @@ Press **Alt** to see underlined access keys. Shortcuts for controls inside a tab
 | Alt+W | Preview in Review job |
 | Alt+Y | Verify in Review job |
 | Alt+X | Export a request in Export to Quantix |
+| Alt+D | Open the handoff folder in Export to Quantix |
 
 ## Follow the result with a screen reader
 
