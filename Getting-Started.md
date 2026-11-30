@@ -9,4 +9,6 @@ dotnet publish desktop/DataBridge.Desktop.csproj -c Release --self-contained fal
 
 Keep the published folder together. Set `DATABRIDGE_PYTHON` to a full Python executable path if Python is outside your PATH.
 
+In the desktop app, press **F1** and choose **Load example** to open the bundled sample files.
+
 Follow [map and review an inventory file](Map-and-Review) to try the bundled example. The [source README](https://github.com/jeremylongworth-source/Flux#readme) lists tests that run without research archives.
