@@ -20,7 +20,7 @@ dotnet publish desktop/DataBridge.Desktop.csproj -c Release --self-contained fal
 .\desktop\bin\Release\net10.0-windows\publish\DataBridge.Desktop.exe
 ```
 
-Keep the published folder together. Set `DATABRIDGE_PYTHON` to a full Python executable path if Python is outside your PATH.
+Keep the published files together when you move the app to another folder.
 
 ## Check your setup
 
