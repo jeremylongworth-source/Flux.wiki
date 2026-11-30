@@ -21,4 +21,12 @@ Press **Alt** to see underlined access keys. Shortcuts for controls inside a tab
 
 In the mapping grid, press F2 to edit the selected cell. In Review job, the status gives accepted and quarantined counts. Focus **Job results** for the details. Use **Previous page** or **Next page** when more records are available.
 
+## Windows contrast themes
+
+On Windows 11, go to **Settings > Accessibility > Contrast themes** to
+choose a contrast theme. The desktop app uses the Windows highlight colors
+for selected text and the active workspace tab. A two-tone outline marks the keyboard focus on
+buttons and inputs. Press **F6** to focus the status message and reveal its
+thicker border. [Microsoft guide to contrast themes](https://learn.microsoft.com/en-us/windows/apps/design/accessibility/high-contrast-themes)
+
 [Back to the wiki home](Home)
