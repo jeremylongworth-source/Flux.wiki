@@ -8,6 +8,8 @@ Press **Alt** to see underlined access keys. Shortcuts for controls inside a tab
 
 | Shortcut | Action |
 |---|---|
+| F1 | Open offline Help |
+| F6 | Focus the latest status message |
 | Alt+O | Open a profile in Profile |
 | Alt+S | Focus the source path |
 | Alt+R | Open Review job |
